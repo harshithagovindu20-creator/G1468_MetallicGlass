@@ -1,8 +1,0 @@
-
-flask
-pandas
-numpy
-scikit-learn
-matminer
-pymatgen
-joblib
