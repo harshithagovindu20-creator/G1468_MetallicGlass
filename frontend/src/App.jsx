@@ -86,8 +86,19 @@ function App() {
         }
       );
 
-      const result = await response.json();
+      
+      
+const responseText = await response.text();
 
+let result;
+
+try {
+  result = JSON.parse(responseText);
+} catch {
+  throw new Error(
+    `Invalid backend response: ${responseText.slice(0, 200)}`
+  );
+}
       if (!response.ok) {
         throw new Error(
           typeof result.detail === "string"
