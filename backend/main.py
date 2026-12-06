@@ -19,9 +19,11 @@ app = FastAPI(
 
 
 
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://g1468-metallic-glass-77hus7a2i-metallic-glass.vercel.app",
         "https://g1468-metallic-glass-vav8.vercel.app"
     ],
     allow_credentials=False,
