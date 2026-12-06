@@ -21,6 +21,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://g1468-metallic-glass-vav8.vercel.app"
+],
     ],
     allow_credentials=False,
     allow_methods=["*"],
