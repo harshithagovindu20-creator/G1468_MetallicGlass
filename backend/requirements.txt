@@ -6,3 +6,4 @@ scikit-learn
 matminer
 pymatgen
 joblib
+uvicorn[standard]
