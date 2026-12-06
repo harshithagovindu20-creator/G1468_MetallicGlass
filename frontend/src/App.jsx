@@ -73,8 +73,9 @@ function App() {
         );
       }
 
-      const response = await fetch(
-        "http://127.0.0.1:8000/predict",
+      
+        const response = await fetch(
+  "https://g1468-metallic-glass-77hus7a2i-metallic-glass.vercel.app/predict",
         {
           method: "POST",
           headers: {
