@@ -19,18 +19,17 @@ app = FastAPI(
 
 
 
-
-app.add_middleware(
+ 
+ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://g1468-metallic-glass-77hus7a2i-metallic-glass.vercel.app",
+        "http://localhost:5173",
         "https://g1468-metallic-glass-vav8.vercel.app"
     ],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
- 
     
 # =====================================================
 # 2. MODEL PATHS
