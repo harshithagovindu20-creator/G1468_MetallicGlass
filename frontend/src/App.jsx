@@ -75,7 +75,8 @@ function App() {
 
       
         const response = await fetch(
-  "https://g1468-metallic-glass-77hus7a2i-metallic-glass.vercel.app/predict",
+  
+          `${import.meta.env.VITE_API_URL}/predict`,
         {
           method: "POST",
           headers: {
