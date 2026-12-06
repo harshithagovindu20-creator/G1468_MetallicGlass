@@ -16,12 +16,11 @@ app = FastAPI(
     description="Predict Tg, Tx, Tl and Dmax from alloy composition",
     version="2.0.0"
 )
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "https://g1468-metallic-glass-77hus7a2i-metallic-glass.vercel.app"
+        "https://g1468-metallic-glass-vav8.vercel.app"
     ],
     allow_credentials=False,
     allow_methods=["*"],
